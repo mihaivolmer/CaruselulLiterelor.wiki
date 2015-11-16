@@ -56,15 +56,15 @@ Validarea este realizata cu ajutorul site-ului [dexOnline](https://dexonline.ro)
 
 <b>Document SDD</b>
 
-https://docs.google.com/document/d/1saQz2teRTwLPyjgEej_epZUyeqossMwmF71_IIXpfgo
+https://docs.google.com/document/d/1saQz2teRTwLPyjgEej_epZUyeqossMwmF71_IIXpfgo/edit?usp=sharing
 
 <b>Minute</b>
 
-https://docs.google.com/document/d/1-vZrZbCS2rngerRpeZ84b2qc7Gs6Uqu0yH9ueXsw9kU
+https://docs.google.com/document/d/1-vZrZbCS2rngerRpeZ84b2qc7Gs6Uqu0yH9ueXsw9kU/edit?usp=sharing
 
-https://docs.google.com/document/d/1GGcb9_5g9ryxcgAulNQpVm-GfRV14Lz7n9boHm2dS-U
+https://docs.google.com/document/d/1GGcb9_5g9ryxcgAulNQpVm-GfRV14Lz7n9boHm2dS-U/edit?usp=sharing
 
 
 <b>Grafic Gantt</b>
 
-https://drive.google.com/drive/folders/0B1NtNP68s0pfYTBkTGh2d0NLWWc
+https://drive.google.com/file/d/0B1NtNP68s0pfQ3lXUm5lYzZzYkU/view?usp=sharing
